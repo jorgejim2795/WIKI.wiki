@@ -29,6 +29,7 @@ Algunas de estas tablas son:
 
 ### Como configurar el protocolo EIGRP EN UN ROUTER:
 
-[![tutorial packet tracer configuracion EIGRP](https://img.youtube.com/watch?v=mnymJ1fF3XM.jpg)](https://www.youtube.com/watch?v=mnymJ1fF3XM "tutorial packet tracer configuracion EIGRP")
+[![](http://img.youtube.com/vi/mnymJ1fF3XM/0.jpg)](https://youtu.be/mnymJ1fF3XM "Click to redirect")
 
-https://www.youtube.com/watch?v=mnymJ1fF3XM
+
+
