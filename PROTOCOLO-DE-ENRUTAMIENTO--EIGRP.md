@@ -28,3 +28,7 @@ Algunas de estas tablas son:
   * **Estado de ruta:** Es l estado de la ruta, puede estar **pasiva** que significa que esta es estable y se puede usar, o puede ser **activa** que significa que esta en proceso de recálculo por parte del DUAL.
 
 ### Como configurar el protocolo EIGRP EN UN ROUTER:
+
+[![tutorial packet tracer configuracion EIGRP](https://img.youtube.com/watch?v=mnymJ1fF3XM.jpg)](https://www.youtube.com/watch?v=mnymJ1fF3XM "tutorial packet tracer configuracion EIGRP")
+
+https://www.youtube.com/watch?v=mnymJ1fF3XM
