@@ -10,4 +10,4 @@
 * [Ventajas](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#ventajas)
 * [Desventajas](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#desventajas)
 * [Como configurar el protocolo EIGRP en un router](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#como-configurar-el-protocolo-eigrp-en-un-router)
-* [CReferencias](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#referencias)
+* [Referencias](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#referencias)
