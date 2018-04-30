@@ -1,4 +1,6 @@
-[**Protocolo de enrutamiento EIGRP**](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP)
+### Protocolo de enrutamiento EIGRP
+* [Presentacion del Grupo](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#presentación-del-grupo)
+* [Protocolo de enrutamiento EIGRP](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP)
 * [Protocolos de enrutamiento](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#protocolos-de-enrutamiento)
 * [Protocolo de enrutamiento EIGRP](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#protocolo-de-enrutamiento-eigrp)
 * [Cálculo de métrica](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#calculo-de-la-metrica)
@@ -6,5 +8,6 @@
 * [Cómo funciona EIGRP](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#cómo-funciona-eigrp)
 * [Formato de paquetes](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#formato-de-paquetes)
 * [Ventajas](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#ventajas)
-* [Desventajas]()
+* [Desventajas](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#desventajas)
 * [Como configurar el protocolo EIGRP en un router](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#como-configurar-el-protocolo-eigrp-en-un-router)
+* [CReferencias](https://github.com/jorgejim2795/WIKI/wiki/PROTOCOLO-DE-ENRUTAMIENTO--EIGRP#referencias)
