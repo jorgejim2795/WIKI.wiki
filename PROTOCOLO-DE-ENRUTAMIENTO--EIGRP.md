@@ -45,7 +45,7 @@ En EIGRP son utilizados cinco tipos de paquetes:
 2. **Actualizaciones:** Se usan para comunicar la posibilidad de alcanzar los destinos. Cuando un vecino es detectado se envían paquetes de actualización, de unidifusión, para que el vecino pueda construir la tabla de topología y siempre son enviadas de forma confiable. 
 3. **Consultas:** Pregunta y envía contestaciones cuando los destinos entran en estado activo. Siempre son de multidifusión a menos que se envíen en respuesta a una solicitud recibida. 
 4. **Contestaciones:** Son enviadas en respuesta a consultas para indicar al originador que no necesita entrar en estado activo porque tiene sucesores factibles. Son unicast al al terminal original de la consulta y se transmiten de forma segura.
-5. ### Solicitudes: Se utilizan para obtener información específica de uno o más vecinos, pueden ser unicast o multicast y son transmitidas de forma no fiable. 
+5. **Solicitudes:** Se utilizan para obtener información específica de uno o más vecinos, pueden ser unicast o multicast y son transmitidas de forma no fiable. 
 
 ### Ventajas:
 
