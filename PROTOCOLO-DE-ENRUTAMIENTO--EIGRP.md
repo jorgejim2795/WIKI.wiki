@@ -14,6 +14,13 @@ Los valores por defecto de las constantes son : K1=1, K2=0, K3=1, K4=0, K5=0. Cu
 4. Establecimiento por adyacencias
 5. Tablas de vecinos y topología
 
+### Cómo funciona EIGRP
+1. **Recuperación/Detección de vecino** es un proceso que utilizan los routers para aprender del estado de los demás routers en la red, les permite saber cuando un router esta en mal funcionamiento esto se logra con pequeños mensajes de saludos que se envían.
+2. **El transporte confiable** soporta multicast y paquetes de unidifusión entremezclados, para mayor eficacia la confiabilidad sólo se brinda cuando es necesaria. El transporte confiable tiene una disposición de enviar los paquetes de multidifusión rápidamente cuando hay paquetes sin acuse de recibo pendientes. Esto ayuda a asegurar que el tiempo de convergencia permanezca lento ante la presencia de links con distintas velocidades.
+3. **Máquina de estados finitos Dual** contiene el proceso de decisión de los cálculos de rutas la métrica se utiliza para seleccionar trayectos eficientes sin loops y las rutas se agregan a una tabla de ruteo, según los sucesores factibles que son routers vecinos utilizados para reenvío de paquetes con rutas no costosas a un destino sin loop de ruteo.
+4. **Módulos dependientes del protocolo** son los responsables de la capa de red,el IP-EIGRP  se encarga del envio y recepcion de paquetes, el análisis de los paquetes y de la nueva información Duales de la nueva información recibida y el IP Routing. IPEIGRP es responsable de redistribuir las rutas aprendidas en otros protocolos de IP Routing.
+
+
 
 Los routers con EIGRP guardan toda la informacion en la RAM, debido a que es suceptible a cambios,m de esta manera reaccion con mayor eficacia que si guardara los datos en otro tipo de memoria. Al igual que otros protocolos, EIGRP guarda esta informacion en varias tablas.
 
