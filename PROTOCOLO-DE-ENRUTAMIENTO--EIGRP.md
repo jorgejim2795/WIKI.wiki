@@ -1,4 +1,7 @@
 # **PROTOCOLO DE ENRUTAMIENTO  EIGRP**
+### Presentación del Grupo 
+
+Nuestro grupo de conforma por Jose Hernández Castro, Jorge Jiménez Mora y Stephanie Zúñiga Vega, tres estudiantes de ingeniería electrónica en nuestro quinto año de carrera y actualmente cursando el curso electivo Redes de computadoras por lo que a continuación se presenta la información necesaria para familiarizarse con el protocolo EIGRP.
 
 ### Protocolos de enrutamiento
 ![](https://1.bp.blogspot.com/-LtdUw4UZQXA/WecpDxYrGfI/AAAAAAAAgkE/vSQOK6nZcVMDq0ZQ_mKBxIxdgFiZOvtlQCLcBGAs/s1600/Captura535.PNG)
@@ -66,4 +69,6 @@ En EIGRP son utilizados cinco tipos de paquetes:
 [![](http://img.youtube.com/vi/mnymJ1fF3XM/0.jpg)](https://youtu.be/mnymJ1fF3XM "Click to redirect")
 
 
-
+### Referencias 
+Cisco. (). Introducción a EIGRP. Recuperado de https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.pdf
+ 
