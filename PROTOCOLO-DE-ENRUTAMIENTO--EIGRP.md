@@ -2,8 +2,6 @@
 
 ### Protocolos de enrutamiento
 
-![](https://www.google.com/search?q=protocolos+de+enrutamiento&client=ubuntu&hs=YDi&channel=fs&source=lnms&tbm=isch&sa=X&ved=0ahUKEwimxJC-j-HaAhVooFkKHSQvAVwQ_AUICigB&biw=1533&bih=771#imgrc=OWdWMPpmAeWV1M:)
-
 Los protocolos de enrutamiento es la aplicación de un algoritmo de enrutamiento en el software o hardware, es decir; son un conjunto de reglas utilizadas por un router cuando se comunica con otros routers, con el fin de compartir información de enrutamiento, la cual se utiliza para construir y mantener las tablas de enrutamiento.
 Entre los tipos de enrutamiento se encuentra el Tipo A- Interior en el que se administran rutas que interconectan redes dentro de un único sistema autónomo, un ejemplo de este tipo de enrutamiento es el EIGRP.
 
