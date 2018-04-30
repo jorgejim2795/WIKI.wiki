@@ -54,7 +54,7 @@ En EIGRP son utilizados cinco tipos de paquetes:
 3. Soporta todas las tecnologías WAN, los enlaces dedicados,los enlaces punto a punto y tecnología de multiacceso sin difusición.
 4. Soporta máscaras de subred de tamaño variable (VLSM), con lo que promueve una asignación eficaz de las direcciones IP.
 
-**Desventajas:**
+### Desventajas:
 1. No es estándar por lo que solo puede ser utilizado por compañías que posean productos de Cisco.
 2. El algoritmo DUAL es complejo y de alto costo de CPU.
 
