@@ -1,11 +1,13 @@
 # **PROTOCOLO DE ENRUTAMIENTO  EIGRP**
 
 ### Protocolos de enrutamiento
-
+![](https://1.bp.blogspot.com/-LtdUw4UZQXA/WecpDxYrGfI/AAAAAAAAgkE/vSQOK6nZcVMDq0ZQ_mKBxIxdgFiZOvtlQCLcBGAs/s1600/Captura535.PNG)
 Los protocolos de enrutamiento es la aplicación de un algoritmo de enrutamiento en el software o hardware, es decir; son un conjunto de reglas utilizadas por un router cuando se comunica con otros routers, con el fin de compartir información de enrutamiento, la cual se utiliza para construir y mantener las tablas de enrutamiento.
 Entre los tipos de enrutamiento se encuentra el Tipo A- Interior en el que se administran rutas que interconectan redes dentro de un único sistema autónomo, un ejemplo de este tipo de enrutamiento es el EIGRP.
 
 ### Protocolo de enrutamiento EIGRP
+
+![](http://i1.wp.com/www.universoguru.com/wp-content/uploads/2013/06/eigrp.jpg?resize=524%2C239)
 
 El protocolo de enrutamiento EIGRP (Enhanced Interior Gateway Routing Protocol) es un protocolo de encaminamiento vector distancia avanzado, desarrollado por Cisco. Este utiliza un algoritmo de vector distancia y estado de enlace. EIGRP mejora las propiedades de convergencia y opera con mayor eficiencia que IGRP. Este posee un tamaño de 32 bits en comparación de 24 que utiliza el IGRP
 
@@ -55,6 +57,7 @@ En EIGRP son utilizados cinco tipos de paquetes:
 4. Soporta máscaras de subred de tamaño variable (VLSM), con lo que promueve una asignación eficaz de las direcciones IP.
 
 ### Desventajas:
+
 1. No es estándar por lo que solo puede ser utilizado por compañías que posean productos de Cisco.
 2. El algoritmo DUAL es complejo y de alto costo de CPU.
 
