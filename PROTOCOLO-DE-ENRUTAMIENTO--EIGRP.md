@@ -72,6 +72,8 @@ En EIGRP son utilizados cinco tipos de paquetes:
 
 [Archivo Packet Tracert](https://github.com/jorgejim2795/WIKI/raw/master/practica_guiada.pkt)
 
+[Link de descarga: Packet Tracert](https://www.netacad.com/es/courses/packet-tracer)
+
 ### Referencias 
 Cisco. (). Introducción a EIGRP. Recuperado de https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.pdf
  
